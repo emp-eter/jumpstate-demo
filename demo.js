@@ -18,6 +18,7 @@
   var bar = document.createElement('div');
   bar.className = 'demo-banner';
   bar.textContent = isLogin ? 'DEMÓ - belépés: admin / admin'
+          : isAdmin ? 'DEMÓ admin felület - a mentés és a törlés itt nem működik'
           : en ? 'DEMO - preview of www.jumpstate.hu' : 'DEMÓ - a www.jumpstate.hu előnézete';
   document.body.insertBefore(bar, document.body.firstChild);
 
@@ -29,7 +30,7 @@
 
   document.addEventListener('submit', function (e) {
     e.preventDefault(); e.stopPropagation();
-    var f = e.target, action = f.getAttribute('action') || '';
+    var f = e.target, action = f.action || '';
     if (isLogin) {
       var u = (f.elements.email.value || '').trim(), p = f.elements.password.value;
       if (u === 'admin' && p === 'admin') { setLogin(true); location.href = base + 'admin/'; }
