@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Új esemény · JumpState admin</title>
+    <link rel="stylesheet" href="../../../css/admin.css?v=1796126149">
+<meta name="robots" content="noindex">
+</head>
+<body>
+        <div class="admin">
+        <aside class="sidebar">
+            <a href="../../" class="brand">JUMPSTATE <small>admin</small></a>
+            <nav>
+                <a href="../../" class="">Áttekintés</a>
+                <a href="../" class="on">Események és jegyek</a>
+                <a href="../../orders/" class="">Rendelések</a>
+                <a href="../../posts/" class="">Blog</a>
+                <a href="../../videos/" class="">Vlog (videók)</a>
+                <a href="../../subscribers/" class="">Hírlevél-feliratkozók</a>
+            </nav>
+            <div class="sidebar-foot">
+                <a href="../../../" target="_blank">Weboldal megnyitása ↗</a>
+                <span class="muted">admin</span>
+                <form method="post" action="../../logout/"><button class="linklike">Kijelentkezés</button></form>
+            </div>
+        </aside>
+        <main class="content">
+                                                    <div class="row-between">
+        <h1>Új esemény</h1>
+            </div>
+
+    <form method="post" action="../" class="card stack">
+                
+        <label class="inline big"><input type="checkbox" name="is_published" value="1" > Publikus (megjelenik a weboldalon)</label>
+
+        <div class="grid2">
+            <label>Cím (magyar) * <input name="title_hu" value="" required></label>
+            <label>Cím (angol) <input name="title_en" value="" placeholder="Ha üres, a magyar jelenik meg"></label>
+            <label>Alcím (magyar) <input name="edition_hu" value="" placeholder="pl. Nagykoncert, Párizs"></label>
+            <label>Alcím (angol) <input name="edition_en" value=""></label>
+        </div>
+
+        <div class="grid3">
+            <label>Dátum * <input type="date" name="starts_on" value="2027-01-02" required></label>
+            <label>Kapunyitás <input name="doors" value="" placeholder="18:00"></label>
+            <label>Kiemelőszín <input type="color" name="accent" value="#ff5a1f"></label>
+        </div>
+
+        <div class="grid2">
+            <label>Helyszín (magyar) <input name="venue_hu" value=""></label>
+            <label>Helyszín (angol) <input name="venue_en" value=""></label>
+        </div>
+
+        <div class="grid2">
+            <label>Leírás (magyar) <textarea name="description_hu" rows="8"></textarea></label>
+            <label>Leírás (angol) <textarea name="description_en" rows="8"></textarea></label>
+        </div>
+        <p class="hint">Új bekezdéshez hagyj egy üres sort.</p>
+
+        <label>Fellépők
+            <textarea name="lineup_text" rows="4" placeholder="Soronként egy: Név | magyar megjegyzés | angol megjegyzés&#10;pl. Pataky Művek | előzenekar | support act"></textarea>
+        </label>
+
+        <fieldset class="stack">
+            <legend><label class="inline"><input type="checkbox" name="has_menu" value="1" > Menü blokk megjelenítése (pl. vacsoraestnél)</label></legend>
+            <div class="grid2">
+                <label>Menü (magyar, soronként egy fogás) <textarea name="menu_hu" rows="5"></textarea></label>
+                <label>Menü (angol) <textarea name="menu_en" rows="5"></textarea></label>
+            </div>
+        </fieldset>
+
+        <div class="grid2">
+            <label>YouTube-videó (link) <input name="youtube" value=""></label>
+            <label>Webcím (slug) <input name="slug" value="" placeholder="Üresen hagyva automatikus"></label>
+        </div>
+
+        <div class="row-between">
+            <button class="btn">Esemény létrehozása</button>
+        </div>
+    </form>
+
+            </main>
+    </div>
+<script src="../../../demo.js" defer></script>
+</body>
+</html>

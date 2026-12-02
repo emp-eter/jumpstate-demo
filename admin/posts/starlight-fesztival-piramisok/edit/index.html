@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Starlight Fesztivál a piramisoknál · JumpState admin</title>
+    <link rel="stylesheet" href="../../../../css/admin.css?v=1796126149">
+<meta name="robots" content="noindex">
+</head>
+<body>
+        <div class="admin">
+        <aside class="sidebar">
+            <a href="../../../" class="brand">JUMPSTATE <small>admin</small></a>
+            <nav>
+                <a href="../../../" class="">Áttekintés</a>
+                <a href="../../../events/" class="">Események és jegyek</a>
+                <a href="../../../orders/" class="">Rendelések</a>
+                <a href="../../" class="on">Blog</a>
+                <a href="../../../videos/" class="">Vlog (videók)</a>
+                <a href="../../../subscribers/" class="">Hírlevél-feliratkozók</a>
+            </nav>
+            <div class="sidebar-foot">
+                <a href="../../../../" target="_blank">Weboldal megnyitása ↗</a>
+                <span class="muted">admin</span>
+                <form method="post" action="../../../logout/"><button class="linklike">Kijelentkezés</button></form>
+            </div>
+        </aside>
+        <main class="content">
+                                                    <div class="row-between">
+        <h1>Starlight Fesztivál a piramisoknál</h1>
+                    <a href="../../../../blog/starlight-fesztival-piramisok/" target="_blank">Megtekintés a weboldalon ↗</a>
+            </div>
+
+    <form method="post" enctype="multipart/form-data" action="../" class="card stack">
+                  
+        <label class="inline big"><input type="checkbox" name="is_published" value="1" checked> Publikus (megjelenik a weboldalon)</label>
+
+        <div class="grid2">
+            <label>Cím (magyar) * <input name="title_hu" value="Starlight Fesztivál a piramisoknál" required></label>
+            <label>Cím (angol) <input name="title_en" value="Starlight Festival at the Pyramids" placeholder="Ha üres, a magyar jelenik meg"></label>
+        </div>
+
+        <div class="grid2">
+            <label>Szöveg (magyar) * <textarea name="body_hu" rows="16" required>Októberben rendezték meg a Starlight Fesztivált (régi Exit Festival - Szerbia - szervezői). Sajnos nem vettem részt, pedig a piramisok látványa, főleg egy rendezvénnyel egybekötve hatalmas feeling. Amikor ott jártam, Tiesto speciális 3 órás setjén, nem voltak daruk, LED-falak és mégis elképesztő volt a látvány, hiszen a piramis megvilágítása a zenéhez volt igazítva. Plusz jó sok lézer és ez bőven elég volt, sőt még attól is több! Nem tudom milyen lehetett élőben ez a két daru és LED-fal, de lehet pont kitakarta a lényeget, vagyis a piramisokat.
+
+A szerb szervezőket politikai okokból ellehetetlenítették hazájukban, pedig az ottani rendezvényük is világhírű volt. Új helyszínt keresve jutottak el Kairóba (és még Horvátországba, Máltába, Montenegróba), ahova a hétvégi teltházas eseményükre 114 országból érkeztek.
+
+Maga a tény, hogy egy 4000 éves műemlék mellett (bár elég távol, hiszen így látványos) rendezhetnek bulikat, elektronikus zenei eventeket és koncerteket elképesztő. Bár ott is vannak negatív hangok, de úgy fest, hogy egyre több esemény van már itt, pár hét múlva például Shakira és Argy is fellép. Utóbbin én is ott leszek és természetesen videóval is készülök!</textarea></label>
+            <label>Szöveg (angol) <textarea name="body_en" rows="16">The Starlight Festival took place in October, run by the organisers of Serbia&#039;s former Exit Festival. Sadly I couldn&#039;t make it, even though the sight of the pyramids, especially combined with an event, is an incredible feeling. When I was there for Tiësto&#039;s special three-hour set, there were no cranes or LED walls, and the view was still stunning because the lighting on the pyramid was synced to the music. Add plenty of lasers and that was more than enough! I don&#039;t know what the two cranes and LED wall were like in person, but they may have blocked the main attraction: the pyramids themselves.
+
+The Serbian organisers were pushed out of their home country for political reasons, even though their event there was world-famous. Looking for a new venue, they ended up in Cairo (as well as Croatia, Malta and Montenegro), where people from 114 countries came to their sold-out weekend.
+
+The very fact that you can hold parties, electronic music events and concerts next to a 4,000-year-old monument (though at a fair distance, which is what makes it spectacular) is amazing. There are critical voices there too, but it looks like more and more events are coming: in a few weeks, for example, Shakira and Argy will perform. I&#039;ll be at the latter, and of course I&#039;m making a video!</textarea></label>
+        </div>
+        <p class="hint">Új bekezdéshez hagyj egy üres sort. Ha nincs angol szöveg, az angol oldalon a magyar jelenik meg.</p>
+
+        <fieldset class="stack">
+            <legend>Borítókép</legend>
+                            <div class="image-preview">
+                    <img src="https://yt3.ggpht.com/FBYqdKKvbJieyEKzHLQX1v7HNw2LH9HNvGRCwa1vP2A5WhYV25tDQYmxwnnRYLodAWx74Flz8BcduQ=s1300-nd-v1" alt="" referrerpolicy="no-referrer">
+                    <label class="inline"><input type="checkbox" name="remove_image" value="1"> Kép eltávolítása</label>
+                </div>
+                        <div class="grid2">
+                <label>Kép feltöltése (JPG, PNG, WebP, max. 8 MB) <input type="file" name="image_file" accept="image/jpeg,image/png,image/webp"></label>
+                <label>…vagy kép linkje <input type="url" name="image_url" placeholder="https://…"></label>
+            </div>
+        </fieldset>
+
+        <div class="grid3">
+            <label>Megjelenés dátuma <input type="date" name="published_on" value=""></label>
+            <label>Forrás link (pl. YouTube-poszt) <input type="url" name="source_url" value="https://www.youtube.com/post/Ugkx43Dw8mSHlvjYmIQz8XNp6zP6JuuELnZy"></label>
+            <label>Webcím (slug) <input name="slug" value="starlight-fesztival-piramisok" placeholder="Üresen hagyva automatikus"></label>
+        </div>
+
+        <div><button class="btn">Mentés</button></div>
+    </form>
+
+            <form method="post" action="../" class="danger-zone">
+                         <button class="linklike danger">Cikk törlése</button>
+        </form>
+            </main>
+    </div>
+<script src="../../../../demo.js" defer></script>
+</body>
+</html>

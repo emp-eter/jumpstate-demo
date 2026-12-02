@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Vlog · JumpState admin</title>
+    <link rel="stylesheet" href="../../css/admin.css?v=1796126149">
+<meta name="robots" content="noindex">
+</head>
+<body>
+        <div class="admin">
+        <aside class="sidebar">
+            <a href="../" class="brand">JUMPSTATE <small>admin</small></a>
+            <nav>
+                <a href="../" class="">Áttekintés</a>
+                <a href="../events/" class="">Események és jegyek</a>
+                <a href="../orders/" class="">Rendelések</a>
+                <a href="../posts/" class="">Blog</a>
+                <a href="./" class="on">Vlog (videók)</a>
+                <a href="../subscribers/" class="">Hírlevél-feliratkozók</a>
+            </nav>
+            <div class="sidebar-foot">
+                <a href="../../" target="_blank">Weboldal megnyitása ↗</a>
+                <span class="muted">admin</span>
+                <form method="post" action="../logout/"><button class="linklike">Kijelentkezés</button></form>
+            </div>
+        </aside>
+        <main class="content">
+                                                    <h1>Vlog (videók)</h1>
+    <p class="hint">A videók a YouTube-on maradnak, az oldal csak beágyazza őket. Elég a videó linkje, a címet automatikusan lekérjük.</p>
+
+    <form method="post" action="./" class="card grid-video add">
+                <label>YouTube-link * <input name="url" value="" placeholder="https://www.youtube.com/watch?v=…" required></label>
+        <label>Cím (nem kötelező) <input name="title" value="" placeholder="Automatikus a YouTube-ról"></label>
+        <button class="btn">+ Videó hozzáadása</button>
+    </form>
+
+    <div class="video-admin">
+                    <div class="card video-row">
+                <img src="https://i.ytimg.com/vi/2yMHU4XQS20/hqdefault.jpg" alt="" loading="lazy">
+                <form method="post" action="2/" class="stack">
+                                         <label>Cím <input name="title" value="Napóleon kastélyában buliztam és csigát ettem Párizsban" required></label>
+                    <div class="row-between">
+                        <label class="inline"><input type="checkbox" name="is_published" value="1" checked> Látható</label>
+                        <span>
+                            <a href="https://www.youtube.com/watch?v=2yMHU4XQS20" target="_blank">YouTube ↗</a>
+                            <button class="btn small">Mentés</button>
+                        </span>
+                    </div>
+                </form>
+                <form method="post" action="2/">
+                     <button class="linklike danger">Eltávolítás</button>
+                </form>
+            </div>
+                    <div class="card video-row">
+                <img src="https://i.ytimg.com/vi/CFB02XjQRdw/hqdefault.jpg" alt="" loading="lazy">
+                <form method="post" action="1/" class="stack">
+                                         <label>Cím <input name="title" value="3 millió ember érkezik Berlinbe, hogy EZT lássa! 🇩🇪" required></label>
+                    <div class="row-between">
+                        <label class="inline"><input type="checkbox" name="is_published" value="1" checked> Látható</label>
+                        <span>
+                            <a href="https://www.youtube.com/watch?v=CFB02XjQRdw" target="_blank">YouTube ↗</a>
+                            <button class="btn small">Mentés</button>
+                        </span>
+                    </div>
+                </form>
+                <form method="post" action="1/">
+                     <button class="linklike danger">Eltávolítás</button>
+                </form>
+            </div>
+            </div>
+        </main>
+    </div>
+<script src="../../demo.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Hírlevél-feliratkozók · JumpState admin</title>
+    <link rel="stylesheet" href="../../css/admin.css?v=1796126149">
+<meta name="robots" content="noindex">
+</head>
+<body>
+        <div class="admin">
+        <aside class="sidebar">
+            <a href="../" class="brand">JUMPSTATE <small>admin</small></a>
+            <nav>
+                <a href="../" class="">Áttekintés</a>
+                <a href="../events/" class="">Események és jegyek</a>
+                <a href="../orders/" class="">Rendelések</a>
+                <a href="../posts/" class="">Blog</a>
+                <a href="../videos/" class="">Vlog (videók)</a>
+                <a href="./" class="on">Hírlevél-feliratkozók</a>
+            </nav>
+            <div class="sidebar-foot">
+                <a href="../../" target="_blank">Weboldal megnyitása ↗</a>
+                <span class="muted">admin</span>
+                <form method="post" action="../logout/"><button class="linklike">Kijelentkezés</button></form>
+            </div>
+        </aside>
+        <main class="content">
+                                                    <div class="row-between">
+        <h1>Hírlevél-feliratkozók <span class="muted">(5)</span></h1>
+        <a class="btn" href="export/">Letöltés (CSV)</a>
+    </div>
+    <p class="hint">A CSV közvetlenül importálható hírlevélküldőbe (pl. MailerLite, Brevo).</p>
+
+    <table class="table">
+        <thead><tr><th>E-mail</th><th>Nyelv</th><th>Feliratkozott</th><th></th></tr></thead>
+        <tbody>
+                    <tr>
+                <td>teszt.anna@example.com</td>
+                <td>HU</td>
+                <td class="nowrap">2026.11.22. 14:17</td>
+                <td class="right">
+                    <form method="post" action="1/">
+                         <button class="linklike danger">Törlés</button>
+                    </form>
+                </td>
+            </tr>
+                    <tr>
+                <td>teszt.erika@example.com</td>
+                <td>HU</td>
+                <td class="nowrap">2026.11.24. 14:17</td>
+                <td class="right">
+                    <form method="post" action="2/">
+                         <button class="linklike danger">Törlés</button>
+                    </form>
+                </td>
+            </tr>
+                    <tr>
+                <td>test.john@example.com</td>
+                <td>EN</td>
+                <td class="nowrap">2026.11.29. 14:17</td>
+                <td class="right">
+                    <form method="post" action="3/">
+                         <button class="linklike danger">Törlés</button>
+                    </form>
+                </td>
+            </tr>
+                    <tr>
+                <td>hirlevel.teszt@example.com</td>
+                <td>HU</td>
+                <td class="nowrap">2026.12.01. 14:17</td>
+                <td class="right">
+                    <form method="post" action="4/">
+                         <button class="linklike danger">Törlés</button>
+                    </form>
+                </td>
+            </tr>
+                    <tr>
+                <td>newsletter.test@example.com</td>
+                <td>EN</td>
+                <td class="nowrap">2026.12.01. 14:17</td>
+                <td class="right">
+                    <form method="post" action="5/">
+                         <button class="linklike danger">Törlés</button>
+                    </form>
+                </td>
+            </tr>
+                </tbody>
+    </table>
+
+            </main>
+    </div>
+<script src="../../demo.js" defer></script>
+</body>
+</html>

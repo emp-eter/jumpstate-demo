@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="hu">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Áttekintés · JumpState admin</title>
+    <link rel="stylesheet" href="../css/admin.css?v=1796126149">
+<meta name="robots" content="noindex">
+</head>
+<body>
+        <div class="admin">
+        <aside class="sidebar">
+            <a href="./" class="brand">JUMPSTATE <small>admin</small></a>
+            <nav>
+                <a href="./" class="on">Áttekintés</a>
+                <a href="events/" class="">Események és jegyek</a>
+                <a href="orders/" class="">Rendelések</a>
+                <a href="posts/" class="">Blog</a>
+                <a href="videos/" class="">Vlog (videók)</a>
+                <a href="subscribers/" class="">Hírlevél-feliratkozók</a>
+            </nav>
+            <div class="sidebar-foot">
+                <a href="../" target="_blank">Weboldal megnyitása ↗</a>
+                <span class="muted">admin</span>
+                <form method="post" action="logout/"><button class="linklike">Kijelentkezés</button></form>
+            </div>
+        </aside>
+        <main class="content">
+                                                    <h1>Áttekintés</h1>
+
+    <div class="stats">
+        <div class="stat"><span>Fizetett bevétel</span><strong>169 630 Ft</strong></div>
+        <div class="stat"><span>Fizetésre váró rendelés</span><strong>1</strong></div>
+        <div class="stat"><span>Hírlevél-feliratkozó</span><strong>5</strong></div>
+    </div>
+
+    <h2>Közelgő események - eladott jegyek</h2>
+            <div class="card">
+            <div class="row-between">
+                <h3>Borangolás a Világban <span class="muted">· Párizs</span></h3>
+                <span class="muted">2027.02.20. </span>
+            </div>
+                            <table class="table compact">
+                    <thead><tr><th>Jegytípus</th><th class="num">Fizetett</th><th class="num">Foglalt (fizetés alatt)</th><th class="num">Keret</th><th>Telítettség</th></tr></thead>
+                    <tbody>
+                                                                                            <tr>
+                            <td>Vacsorajegy</td>
+                            <td class="num">2</td>
+                            <td class="num">0</td>
+                            <td class="num">-</td>
+                            <td></td>
+                        </tr>
+                                                                                            <tr>
+                            <td>Sétálójegy</td>
+                            <td class="num">4</td>
+                            <td class="num">0</td>
+                            <td class="num">-</td>
+                            <td></td>
+                        </tr>
+                                        </tbody>
+                </table>
+                    </div>
+            <div class="card">
+            <div class="row-between">
+                <h3>EDDA Művek <span class="muted">· Nagykoncert</span></h3>
+                <span class="muted">2027.09.25. </span>
+            </div>
+                            <table class="table compact">
+                    <thead><tr><th>Jegytípus</th><th class="num">Fizetett</th><th class="num">Foglalt (fizetés alatt)</th><th class="num">Keret</th><th>Telítettség</th></tr></thead>
+                    <tbody>
+                                                                                            <tr>
+                            <td>Ülőjegy</td>
+                            <td class="num">3</td>
+                            <td class="num">2</td>
+                            <td class="num">200</td>
+                            <td><div class="bar"><span style="width: 2%"></span></div></td>
+                        </tr>
+                                                                                            <tr>
+                            <td>Állójegy</td>
+                            <td class="num">10</td>
+                            <td class="num">0</td>
+                            <td class="num">2000</td>
+                            <td><div class="bar"><span style="width: 1%"></span></div></td>
+                        </tr>
+                                        </tbody>
+                </table>
+                    </div>
+    
+    <div class="row-between">
+        <h2>Legutóbbi rendelések</h2>
+        <a href="orders/">Összes →</a>
+    </div>
+    <table class="table">
+    <thead><tr><th>Azonosító</th><th>Dátum</th><th>Vevő</th><th class="num">Jegy</th><th class="num">Összeg</th><th>Állapot</th></tr></thead>
+    <tbody>
+            <tr>
+            <td><a href="orders/WOR3CKAEWJIY/"><code>WOR3CKAEWJIY</code></a></td>
+            <td class="nowrap">2026.12.02. 14:12</td>
+            <td>Teszt Gabi<br><span class="muted">teszt.gabi@example.com</span></td>
+            <td class="num">2</td>
+            <td class="num nowrap">19 980 Ft</td>
+            <td><span class="pill status-pending">Fizetésre vár</span></td>
+        </tr>
+            <tr>
+            <td><a href="orders/L4KYWZF3FRFJ/"><code>L4KYWZF3FRFJ</code></a></td>
+            <td class="nowrap">2026.11.30. 12:15</td>
+            <td>Teszt Ferenc<br><span class="muted">teszt.ferenc@example.com</span></td>
+            <td class="num">6</td>
+            <td class="num nowrap">41 940 Ft</td>
+            <td><span class="pill status-paid">Fizetve</span></td>
+        </tr>
+            <tr>
+            <td><a href="orders/OT1FFSSRAHM2/"><code>OT1FFSSRAHM2</code></a></td>
+            <td class="nowrap">2026.11.29. 13:15</td>
+            <td>Teszt Erika<br><span class="muted">teszt.erika@example.com</span></td>
+            <td class="num">3</td>
+            <td class="num nowrap">14 970 Ft</td>
+            <td><span class="pill status-paid">Fizetve</span></td>
+        </tr>
+            <tr>
+            <td><a href="orders/3ZQZGHILRTF9/"><code>3ZQZGHILRTF9</code></a></td>
+            <td class="nowrap">2026.11.28. 14:15</td>
+            <td>Test John<br><span class="muted">test.john@example.com</span></td>
+            <td class="num">2</td>
+            <td class="num nowrap">14 980 Ft</td>
+            <td><span class="pill status-paid">Fizetve</span></td>
+        </tr>
+            <tr>
+            <td><a href="orders/PAQOH1VQDEQV/"><code>PAQOH1VQDEQV</code></a></td>
+            <td class="nowrap">2026.11.27. 15:15</td>
+            <td>Teszt Dénes<br><span class="muted">teszt.denes@example.com</span></td>
+            <td class="num">1</td>
+            <td class="num nowrap">6 990 Ft</td>
+            <td><span class="pill status-cancelled">Törölve</span></td>
+        </tr>
+            <tr>
+            <td><a href="orders/MEXFZZ4ROHBA/"><code>MEXFZZ4ROHBA</code></a></td>
+            <td class="nowrap">2026.11.26. 16:15</td>
+            <td>Teszt Csilla<br><span class="muted">teszt.csilla@example.com</span></td>
+            <td class="num">2</td>
+            <td class="num nowrap">49 800 Ft</td>
+            <td><span class="pill status-paid">Fizetve</span></td>
+        </tr>
+            <tr>
+            <td><a href="orders/5J2E4AKZBOPA/"><code>5J2E4AKZBOPA</code></a></td>
+            <td class="nowrap">2026.11.24. 18:15</td>
+            <td>Teszt Béla<br><span class="muted">teszt.bela@example.com</span></td>
+            <td class="num">4</td>
+            <td class="num nowrap">27 960 Ft</td>
+            <td><span class="pill status-paid">Fizetve</span></td>
+        </tr>
+            <tr>
+            <td><a href="orders/XTFPNK5OERGU/"><code>XTFPNK5OERGU</code></a></td>
+            <td class="nowrap">2026.11.23. 19:15</td>
+            <td>Teszt Anna<br><span class="muted">teszt.anna@example.com</span></td>
+            <td class="num">2</td>
+            <td class="num nowrap">19 980 Ft</td>
+            <td><span class="pill status-paid">Fizetve</span></td>
+        </tr>
+        </tbody>
+</table>
+        </main>
+    </div>
+<script src="../demo.js" defer></script>
+</body>
+</html>
