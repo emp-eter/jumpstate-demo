@@ -288,6 +288,15 @@ p { margin: 0; }
 .footer-links { display: flex; gap: 18px; flex-wrap: wrap; }
 .footer-links a { color: var(--muted); text-decoration: none; font-size: 14px; }
 .footer-links a:hover { color: var(--text); }
+.social { display: flex; flex-direction: column; gap: 10px; }
+.social-title { font-size: 13px; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+.social-list { list-style: none; margin: 0; padding: 0; display: flex; gap: 10px; flex-wrap: wrap; }
+.social-link { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 8px 16px 8px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--text); text-decoration: none; font-weight: 700; font-size: 15px; transition: border-color .15s ease, background .15s ease; }
+.social-link svg { width: 22px; height: 22px; fill: currentColor; flex: none; }
+.social-link:hover { border-color: currentColor; }
+.social-link.is-youtube svg { color: #ff0033; }
+.social-link.is-facebook svg { color: #1877f2; }
+.social-link.is-tiktok svg { color: #fff; filter: drop-shadow(1.5px 1.5px 0 #fe2c55) drop-shadow(-1.5px -1.5px 0 #25f4ee); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
